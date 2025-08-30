@@ -1,0 +1,14 @@
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\bin\Debug\net9.0\Prueba2.exe
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\bin\Debug\net9.0\Prueba2.deps.json
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\bin\Debug\net9.0\Prueba2.runtimeconfig.json
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\bin\Debug\net9.0\Prueba2.dll
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\bin\Debug\net9.0\Prueba2.pdb
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.AssemblyInfoInputs.cache
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.AssemblyInfo.cs
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.csproj.CoreCompileInputs.cache
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.dll
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\refint\Prueba2.dll
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.pdb
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\Prueba2.genruntimeconfig.cache
+C:\Users\denis\OneDrive\Desktop\UAM programacion\Prueba2\obj\Debug\net9.0\ref\Prueba2.dll
